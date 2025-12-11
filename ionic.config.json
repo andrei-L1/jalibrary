@@ -1,0 +1,7 @@
+{
+  "name": "jalibrary",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
